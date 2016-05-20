@@ -32,8 +32,10 @@ http://www.pyrosetta.org/tutorials
 ###Protein Data Bank structure#
 http://www.rcsb.org/pdb/explore/explore.do?structureId=1AMU
 
-This is the crystal structure of an NRPS adenylation domain, with phenylalanine and AMP present in the binding pocket. If you download the .pdb file you can manipulate it with PyMOL and PyRosetta. Also in the link are the structure for the PHE and AMP ligands, which you can use if you follow the last link of the mutagenesis wiki.
+This is the crystal structure of an NRPS adenylation domain, with phenylalanine and AMP present in the binding pocket. If you download the .pdb file you can manipulate it with PyMOL and PyRosetta. Also in the link are the structures for the PHE and AMP ligands, which you can use if you follow the last link of the mutagenesis wiki.
 
 ##Progress#
 
-Loaded the A-domain structure with PyRosetta and added the PHE and AMP ligands from .params files. Following and getting familiar with the mutagenesis procedure and how it affects the energy score of the structure. Planning to possibly try to manually recreate Chen et. al.'s (2009) procedure of getting the Phe-specific domain to bind Leucine instead. I have to figure out how to add and position the Leu molecule as a ligand in the model, and afterwards replicate the paper's T278L/A301G mutation and see its energy score. (T278L = the Threonine in position 278 changed to Leucine, etc).
+Loaded the A-domain structure with PyRosetta and added the PHE and AMP ligands from .params files. 
+Following and getting familiar with the mutagenesis procedure and how it affects the energy score of the structure. 
+Planning to possibly try to manually recreate Chen et. al.'s (2009) procedure of getting the Phe-specific domain to bind Leucine instead. I have to figure out how to add and position the Leu molecule as a ligand in the model, and afterwards replicate the paper's T278L/A301G mutation and see its energy score. (T278L = the Threonine in position 278 changed to Leucine, etc).
