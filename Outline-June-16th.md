@@ -1,0 +1,11 @@
+####Progress
+A energy script has been produced, which scores the ΔG of all combinations of aminoacids and domains, resulting in a list of binding (native aminoacid + its specific domain) and nonbinding (any other combination) energies. The idea is that these energies will be used to train a logistic regression algorithm who will be able to conclude whether a new combination will bind successfully or not. We had some trouble with repacking the structures to a minimal energy conformation. After discovering that a PyRosetta refinement script exists, that was used instead. We have obtained the values and statistically normalised them, but it doesn't look like there is a clear distinction between binding and nonbinding values.
+
+We will now be looking into de novo protein design, that is creating the 3D structure of a protein from scratch. There are a number of methods for this (https://en.wikipedia.org/wiki/De_novo_protein_structure_prediction), I am currently looking into using an ab initio protocol that PyRosetta already has installed( import rosetta.protocols.abinitio as ab). I will most likely be trying it out and looking at its usage this week. I will also be looking into adapting the algorithm used by Richter et. al. (De Novo Enzyme design Using Rosetta3), which you can find in our dropbox.
+
+Another idea is to only look at the energy between only the amino acid and those 10 critical residues in the binding pocket. I'll have to find a way to get the energy contributions of only those residues, there will most likely be some kind of function in PyRosetta to do this.
+
+####Moving Forward
+
+If anyone is interested in contributing to the lab wiki, let me know! I can give you all a more detailed breakdown of what we're trying to achieve. I know that because I jump between things every few days the meeting updates may not be sufficient.
+Sabrina also mentioned that just the dry lab team should meet up sometime (could be during a break or after work) so we can go through some stuff in more detail. Would everyone be interested in doing this? I'm definitely down, let me know!
